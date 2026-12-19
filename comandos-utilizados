@@ -1,0 +1,14 @@
+ping -c 3 Ip
+
+nmap -sV -p 21,22,445,139 ip
+
+ftp ip
+
+echo -e 'user\user\user\user' > users.txt
+echo -e 'pass\pass\pass\pass' > pass.txt
+
+medusa -h ip -U users.txt -P pass.txt -M módulo de serviço \ -m parâmetros do serviço.
+
+enum4linux -a ip | tee enum4_output.txt
+
+smbclient -L /ip -U usuario
